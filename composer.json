@@ -1,0 +1,43 @@
+{
+    "name": "aditkuma/laravel-bulk-upload",
+    "description": "Queue-backed bulk CSV/Excel upload pipeline for Laravel - any columns, any row count - with a live processed/failed/in-progress/remaining progress dashboard (WebSocket broadcast + polling fallback).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "csv",
+        "excel",
+        "upload",
+        "queue",
+        "import",
+        "bulk-upload"
+    ],
+    "authors": [
+        {
+            "name": "aditkuma"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^9.0",
+        "illuminate/database": "^9.0",
+        "illuminate/queue": "^9.0",
+        "illuminate/broadcasting": "^9.0",
+        "illuminate/http": "^9.0",
+        "phpoffice/phpspreadsheet": "^1.29 || ^2.0 || ^5.0",
+        "pusher/pusher-php-server": "^6.0 || ^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Aditkuma\\LaravelBulkUpload\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Aditkuma\\LaravelBulkUpload\\BulkUploadServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
